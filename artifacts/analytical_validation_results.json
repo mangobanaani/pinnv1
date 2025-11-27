@@ -1,0 +1,48 @@
+{
+  "homogeneous_medium": {
+    "velocity_km_s": 2.0,
+    "domain_size_km": 100.0,
+    "t_max_s": 10.0,
+    "evaluation": {
+      "t_values": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0
+      ],
+      "errors": [
+        0.016124492907949897,
+        0.006962196496663486,
+        0.009968360900848013,
+        0.006676703316632867,
+        0.025619951808246232
+      ],
+      "correlations": [
+        0.9986984999375297,
+        0.9995089171365514,
+        0.9983573034558573,
+        0.9992531069925258,
+        0.9920781398969686
+      ],
+      "max_errors": [
+        0.08090731101475657,
+        0.023657451810546792,
+        0.04094306371605453,
+        0.020563805430199485,
+        0.12765308453092994
+      ]
+    },
+    "average_rmse": 0.0130703410860681,
+    "average_correlation": 0.9975791934838865,
+    "validation_passed": true
+  },
+  "reflection_coefficient": {
+    "c1_km_s": 2.0,
+    "c2_km_s": 3.0,
+    "interface_x_km": 50.0,
+    "R_analytical": 0.2,
+    "T_analytical": 0.8,
+    "note": "Full PINN validation requires layered velocity implementation"
+  }
+}

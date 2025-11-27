@@ -1,0 +1,18 @@
+{
+  "event": "2019 Mindanao M6.6",
+  "n_stations": 1,
+  "magnitude": 6.6,
+  "depth_km": 7.0,
+  "p_amplitude_range": [
+    57406.0,
+    57406.0
+  ],
+  "s_amplitude_range": [
+    214704.0,
+    214704.0
+  ],
+  "distance_range_km": [
+    85.83221969811383,
+    85.83221969811383
+  ]
+}

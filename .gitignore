@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.backup
+*.bak
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Linter/formatter caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Personal notes
+.notes/
+*.md~
+
+# Manuscript (link to arXiv/journal instead)
+docs/paper/
+
+# Generated figures (reproducible from code)
+figures/
+artifacts/**/*.png
+
+# Training logs (too large, not essential for reproduction)
+logs/
+artifacts/**/*.log
+
+# Data files (regenerated via Makefile or downloaded)
+data/**/*.pt
+data/**/*.npz
+data/**/*.png
+data/**/*.md
+
+# OS files
+.DS_Store
+Thumbs.db

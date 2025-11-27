@@ -1,0 +1,14 @@
+PHASE 5: JOINT MULTI-MODAL INVERSION RESULTS
+======================================================================
+
+P-wave Metrics:
+  Correlation:      +0.0329
+  Variance ratio:   0.1%
+  RMSE:             0.940 km/s
+  SSIM:             0.002
+
+S-wave Metrics:
+  Correlation:      +0.6662
+  Variance ratio:   74.2%
+  RMSE:             0.309 km/s
+  SSIM:             0.659

@@ -1,0 +1,9 @@
+ABLATION STUDY MATRIX
+====================================================================================================
+Phase                          Data Modality                       Expected Result                    
+----------------------------------------------------------------------------------------------------
+✓ Phase 1: Surface Only        Displacement (2D)                   ❌ Fail - No depth sensitivity      
+✓ Phase 2: + Boreholes         Displacement + 4 boreholes          ❌ Fail - Too sparse for lateral heterogeneity
+✓ Phase 3: + Dispersion        Displacement + Rayleigh dispersion  ⚠️ Partial - Lateral sensitivity but ambiguous
+✓ Phase 4: Dispersion + Travel Times Dispersion + P-wave arrivals        ✅ Good - Complementary constraints 
+====================================================================================================

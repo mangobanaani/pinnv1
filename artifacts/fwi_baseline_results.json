@@ -1,0 +1,29 @@
+{
+  "method": "FWI (L-BFGS-B)",
+  "parameters": {
+    "block_size_km": 25.0,
+    "contrast": 0.2,
+    "domain_size_km": 100.0,
+    "grid_spacing_km": 4.0,
+    "n_sources": 1,
+    "n_receivers": 121,
+    "max_iterations": 30,
+    "regularization": 0.05
+  },
+  "metrics": {
+    "correlation": 0.09677415935616412,
+    "variance_ratio_pct": 4.247226589359406,
+    "rmse_km_s": 0.4005175296773911,
+    "mae_km_s": 0.3920231645587688,
+    "pred_mean": 1.9995365504019942,
+    "pred_std": 0.08243509656896714,
+    "true_mean": 2.00064,
+    "true_std": 0.3999994879996722
+  },
+  "optimization": {
+    "n_iterations": 7,
+    "n_function_evals": 334,
+    "elapsed_time_s": 110.04482626914978,
+    "converged": false
+  }
+}

@@ -1,0 +1,19 @@
+line-length = 120
+target-version = "py310"
+
+[lint]
+select = ["E", "F", "I", "N"]
+ignore = [
+    "N806",  # Allow uppercase in variable names for physics notation (u_P, c_S, E_total)
+    "N803",  # Allow uppercase in argument names for physics notation
+    "N802",  # Allow uppercase in function names for physics notation (cP_func, cS_const)
+    "N812",  # Allow PyTorch convention: import torch.nn.functional as F
+    "N801",  # Allow PINN_X class naming (common in physics code)
+    "E402",  # Allow module imports not at top (needed for sys.path manipulation in scripts)
+    "E501",  # Allow long lines in scripts (development code, not production library)
+]
+
+[lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"scripts/*.py" = ["F841"]  # Allow unused variables in development scripts
+"src/**/*.py" = ["F841"]  # Allow unused variables in src experimental code

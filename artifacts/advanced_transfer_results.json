@@ -1,0 +1,19 @@
+{
+  "moment_tensor": {
+    "corr_p": -4.794785436990801e-06,
+    "corr_s": -0.0020250255457591082,
+    "note": "Uses synthetic moment tensors - tests architecture capability"
+  },
+  "maml_support50": {
+    "corr_p": -0.012479943439146532,
+    "corr_s": -0.0024447848628822507
+  },
+  "maml_support100": {
+    "corr_p": -0.008991610401222264,
+    "corr_s": -0.014548042492904877
+  },
+  "maml_support200": {
+    "corr_p": -0.011209218696466829,
+    "corr_s": 0.004246666807726333
+  }
+}

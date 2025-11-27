@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "us7000lff4",
+    "origin_time": "2023-12-02T14:37:04.454000Z",
+    "latitude": 8.5266,
+    "longitude": 126.4161,
+    "depth_km": 40.0,
+    "magnitude": 7.6,
+    "magnitude_type": "mww",
+    "region": "19 km E of Gamut, Philippines"
+  },
+  {
+    "id": "usp000jr83",
+    "origin_time": "2012-08-31T12:47:33.380000Z",
+    "latitude": 10.811,
+    "longitude": 126.638,
+    "depth_km": 28.0,
+    "magnitude": 7.6,
+    "magnitude_type": "mww",
+    "region": "89 km E of Sulangan, Philippines"
+  },
+  {
+    "id": "usp000hgmh",
+    "origin_time": "2010-07-23T22:51:11.840000Z",
+    "latitude": 6.497,
+    "longitude": 123.48,
+    "depth_km": 578.0,
+    "magnitude": 7.6,
+    "magnitude_type": "mwc",
+    "region": "61 km W of Bantogon, Philippines"
+  },
+  {
+    "id": "usp000hgmq",
+    "origin_time": "2010-07-23T23:15:10.190000Z",
+    "latitude": 6.776,
+    "longitude": 123.259,
+    "depth_km": 640.6,
+    "magnitude": 7.5,
+    "magnitude_type": "mwc",
+    "region": "72 km S of Panubigan, Philippines"
+  },
+  {
+    "id": "us10007s9c",
+    "origin_time": "2017-01-10T06:13:48.140000Z",
+    "latitude": 4.4782,
+    "longitude": 122.6171,
+    "depth_km": 627.17,
+    "magnitude": 7.3,
+    "magnitude_type": "mww",
+    "region": "189 km SSE of Tabiauan, Philippines"
+  },
+  {
+    "id": "usp000hgmd",
+    "origin_time": "2010-07-23T22:08:11.250000Z",
+    "latitude": 6.718,
+    "longitude": 123.409,
+    "depth_km": 607.1,
+    "magnitude": 7.3,
+    "magnitude_type": "mwc",
+    "region": "68 km W of Gadung, Philippines"
+  },
+  {
+    "id": "us7000myfa",
+    "origin_time": "2024-07-11T02:13:18.585000Z",
+    "latitude": 6.0838,
+    "longitude": 123.1503,
+    "depth_km": 639.503,
+    "magnitude": 7.1,
+    "magnitude_type": "mww",
+    "region": "106 km WSW of Sangay, Philippines"
+  },
+  {
+    "id": "us6000f48v",
+    "origin_time": "2021-08-11T17:46:13.143000Z",
+    "latitude": 6.4748,
+    "longitude": 126.7151,
+    "depth_km": 55.14,
+    "magnitude": 7.1,
+    "magnitude_type": "mww",
+    "region": "60 km ENE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "usb000kdb4",
+    "origin_time": "2013-10-15T00:12:32.050000Z",
+    "latitude": 9.8796,
+    "longitude": 124.1167,
+    "depth_km": 19.04,
+    "magnitude": 7.1,
+    "magnitude_type": "mww",
+    "region": "4 km SE of Sagbayan, Philippines"
+  },
+  {
+    "id": "us6000i5rd",
+    "origin_time": "2022-07-27T00:43:26.871000Z",
+    "latitude": 17.5207,
+    "longitude": 120.8181,
+    "depth_km": 33.729,
+    "magnitude": 7.0,
+    "magnitude_type": "mww",
+    "region": "11 km NE of Bantay, Philippines"
+  },
+  {
+    "id": "us7000d20e",
+    "origin_time": "2021-01-21T12:23:04.255000Z",
+    "latitude": 4.9931,
+    "longitude": 127.5145,
+    "depth_km": 80.0,
+    "magnitude": 7.0,
+    "magnitude_type": "mww",
+    "region": "211 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us2000iyta",
+    "origin_time": "2018-12-29T03:39:09.740000Z",
+    "latitude": 5.8983,
+    "longitude": 126.9209,
+    "depth_km": 60.21,
+    "magnitude": 7.0,
+    "magnitude_type": "mww",
+    "region": "96 km ESE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us7000lfxx",
+    "origin_time": "2023-12-03T19:49:35.739000Z",
+    "latitude": 8.9705,
+    "longitude": 126.6121,
+    "depth_km": 20.0,
+    "magnitude": 6.9,
+    "magnitude_type": "mww",
+    "region": "34 km ENE of Aras-asan, Philippines"
+  },
+  {
+    "id": "us10008ls4",
+    "origin_time": "2017-04-28T20:23:17.260000Z",
+    "latitude": 5.5043,
+    "longitude": 125.0658,
+    "depth_km": 26.0,
+    "magnitude": 6.9,
+    "magnitude_type": "mww",
+    "region": "31 km SW of Burias, Philippines"
+  },
+  {
+    "id": "us6000nhqc",
+    "origin_time": "2024-08-02T22:23:02.111000Z",
+    "latitude": 8.1851,
+    "longitude": 126.6161,
+    "depth_km": 32.0,
+    "magnitude": 6.8,
+    "magnitude_type": "mww",
+    "region": "20 km E of Barcelona, Philippines"
+  },
+  {
+    "id": "us60006rp9",
+    "origin_time": "2019-12-15T06:11:51.155000Z",
+    "latitude": 6.6969,
+    "longitude": 125.1739,
+    "depth_km": 18.0,
+    "magnitude": 6.8,
+    "magnitude_type": "mww",
+    "region": "7 km S of Magsaysay, Philippines"
+  },
+  {
+    "id": "us6000m2jp",
+    "origin_time": "2024-01-08T20:48:42.361000Z",
+    "latitude": 4.9225,
+    "longitude": 126.1575,
+    "depth_km": 62.574,
+    "magnitude": 6.7,
+    "magnitude_type": "mww",
+    "region": "93 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "us6000lp12",
+    "origin_time": "2023-11-17T08:14:10.513000Z",
+    "latitude": 5.5627,
+    "longitude": 125.0013,
+    "depth_km": 52.0,
+    "magnitude": 6.7,
+    "magnitude_type": "mww",
+    "region": "32 km SW of Kablalan, Philippines"
+  },
+  {
+    "id": "us6000eyfk",
+    "origin_time": "2021-07-23T20:48:57.357000Z",
+    "latitude": 13.7047,
+    "longitude": 120.7259,
+    "depth_km": 110.0,
+    "magnitude": 6.7,
+    "magnitude_type": "mww",
+    "region": "15 km S of Hukay, Philippines"
+  },
+  {
+    "id": "usp000jejw",
+    "origin_time": "2012-02-06T03:49:12.520000Z",
+    "latitude": 9.999,
+    "longitude": 123.206,
+    "depth_km": 11.0,
+    "magnitude": 6.7,
+    "magnitude_type": "mww",
+    "region": "2 km NNE of Jimalalud, Philippines"
+  },
+  {
+    "id": "us7000lftp",
+    "origin_time": "2023-12-03T10:35:52.871000Z",
+    "latitude": 8.488,
+    "longitude": 126.7454,
+    "depth_km": 19.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mww",
+    "region": "47 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "usp000hh3f",
+    "origin_time": "2010-07-29T07:31:56.240000Z",
+    "latitude": 6.548,
+    "longitude": 123.222,
+    "depth_km": 618.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mwc",
+    "region": "89 km W of Bantogon, Philippines"
+  },
+  {
+    "id": "usp000hgnj",
+    "origin_time": "2010-07-24T05:35:01.060000Z",
+    "latitude": 6.218,
+    "longitude": 123.519,
+    "depth_km": 553.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mwc",
+    "region": "63 km WSW of Sangay, Philippines"
+  },
+  {
+    "id": "us6000bgbr",
+    "origin_time": "2020-08-18T00:03:48.566000Z",
+    "latitude": 12.0257,
+    "longitude": 124.1272,
+    "depth_km": 10.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mww",
+    "region": "13 km E of San Pedro, Philippines"
+  },
+  {
+    "id": "usp000huac",
+    "origin_time": "2011-02-10T14:41:58.820000Z",
+    "latitude": 4.077,
+    "longitude": 123.039,
+    "depth_km": 525.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mwb",
+    "region": "250 km SSE of Tabiauan, Philippines"
+  },
+  {
+    "id": "usb000t20t",
+    "origin_time": "2014-12-02T05:11:31.000000Z",
+    "latitude": 6.1572,
+    "longitude": 123.1261,
+    "depth_km": 614.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mww",
+    "region": "106 km WSW of Sangay, Philippines"
+  },
+  {
+    "id": "us6000645n",
+    "origin_time": "2019-10-29T01:04:43.879000Z",
+    "latitude": 6.7567,
+    "longitude": 125.0082,
+    "depth_km": 15.0,
+    "magnitude": 6.6,
+    "magnitude_type": "mww",
+    "region": "10 km NE of Columbio, Philippines"
+  },
+  {
+    "id": "us20008ixa",
+    "origin_time": "2017-02-10T14:03:43.920000Z",
+    "latitude": 9.9071,
+    "longitude": 125.4516,
+    "depth_km": 15.0,
+    "magnitude": 6.5,
+    "magnitude_type": "mww",
+    "region": "11 km N of Mabua, Philippines"
+  },
+  {
+    "id": "us1000976a",
+    "origin_time": "2017-07-06T08:03:57.550000Z",
+    "latitude": 11.1269,
+    "longitude": 124.6286,
+    "depth_km": 9.0,
+    "magnitude": 6.5,
+    "magnitude_type": "mww",
+    "region": "2 km S of Lim-oo, Philippines"
+  },
+  {
+    "id": "us700061e9",
+    "origin_time": "2019-10-31T01:11:19.146000Z",
+    "latitude": 6.9098,
+    "longitude": 125.1782,
+    "depth_km": 10.0,
+    "magnitude": 6.5,
+    "magnitude_type": "mww",
+    "region": "2 km ENE of Bulatukan, Philippines"
+  },
+  {
+    "id": "usp000huab",
+    "origin_time": "2011-02-10T14:39:27.710000Z",
+    "latitude": 4.195,
+    "longitude": 122.974,
+    "depth_km": 523.2,
+    "magnitude": 6.5,
+    "magnitude_type": "mww",
+    "region": "235 km SSE of Tabiauan, Philippines"
+  },
+  {
+    "id": "us7000lfi0",
+    "origin_time": "2023-12-02T16:03:41.167000Z",
+    "latitude": 8.4377,
+    "longitude": 126.757,
+    "depth_km": 35.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "47 km NE of Barcelona, Philippines"
+  },
+  {
+    "id": "us6000lcri",
+    "origin_time": "2023-10-04T11:21:47.730000Z",
+    "latitude": 5.3171,
+    "longitude": 126.0438,
+    "depth_km": 113.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "65 km E of Sarangani, Philippines"
+  },
+  {
+    "id": "us6000iwds",
+    "origin_time": "2022-10-25T14:59:00.085000Z",
+    "latitude": 17.6609,
+    "longitude": 120.8147,
+    "depth_km": 6.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "11 km E of Dolores, Philippines"
+  },
+  {
+    "id": "us6000h48d",
+    "origin_time": "2022-03-13T21:05:49.469000Z",
+    "latitude": 14.096,
+    "longitude": 119.3811,
+    "depth_km": 11.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "75 km WNW of Cabra, Philippines"
+  },
+  {
+    "id": "us6000b80p",
+    "origin_time": "2020-08-01T17:09:01.952000Z",
+    "latitude": 7.2932,
+    "longitude": 124.1331,
+    "depth_km": 483.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "11 km SW of Polloc, Philippines"
+  },
+  {
+    "id": "us70005ulm",
+    "origin_time": "2019-10-16T11:37:06.342000Z",
+    "latitude": 6.7147,
+    "longitude": 125.007,
+    "depth_km": 16.12,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "7 km ENE of Columbio, Philippines"
+  },
+  {
+    "id": "usp000j4p4",
+    "origin_time": "2011-07-11T20:47:04.300000Z",
+    "latitude": 9.509,
+    "longitude": 122.175,
+    "depth_km": 19.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "33 km WSW of Cayhagan, Philippines"
+  },
+  {
+    "id": "us70003aj3",
+    "origin_time": "2019-04-23T05:37:53.147000Z",
+    "latitude": 11.7547,
+    "longitude": 125.2013,
+    "depth_km": 56.0,
+    "magnitude": 6.4,
+    "magnitude_type": "mww",
+    "region": "17 km ESE of Tutubigan, Philippines"
+  },
+  {
+    "id": "us6000nht0",
+    "origin_time": "2024-08-03T04:20:26.565000Z",
+    "latitude": 8.2038,
+    "longitude": 126.8354,
+    "depth_km": 15.0,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "44 km E of Barcelona, Philippines"
+  },
+  {
+    "id": "us7000lfkh",
+    "origin_time": "2023-12-02T18:09:25.972000Z",
+    "latitude": 8.4402,
+    "longitude": 126.9387,
+    "depth_km": 46.378,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "63 km ENE of Barcelona, Philippines"
+  },
+  {
+    "id": "us6000d2ra",
+    "origin_time": "2020-12-24T23:43:41.964000Z",
+    "latitude": 13.82,
+    "longitude": 120.6539,
+    "depth_km": 109.0,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "2 km ESE of Calatagan, Philippines"
+  },
+  {
+    "id": "us10006s4v",
+    "origin_time": "2016-09-23T22:53:10.400000Z",
+    "latitude": 6.5717,
+    "longitude": 126.4918,
+    "depth_km": 65.0,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "36 km SE of Tamisan, Philippines"
+  },
+  {
+    "id": "us7000biyd",
+    "origin_time": "2020-09-06T15:23:43.148000Z",
+    "latitude": 6.2693,
+    "longitude": 125.8285,
+    "depth_km": 120.0,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "17 km E of Talagutong, Philippines"
+  },
+  {
+    "id": "usb000rsr5",
+    "origin_time": "2014-07-14T07:59:57.290000Z",
+    "latitude": 5.7144,
+    "longitude": 126.4776,
+    "depth_km": 20.0,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "78 km SSE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "usb000qniy",
+    "origin_time": "2014-05-15T10:16:42.020000Z",
+    "latitude": 9.3832,
+    "longitude": 122.0604,
+    "depth_km": 15.46,
+    "magnitude": 6.3,
+    "magnitude_type": "mww",
+    "region": "51 km WSW of Alim, Philippines"
+  },
+  {
+    "id": "us7000kv90",
+    "origin_time": "2023-09-12T11:03:17.243000Z",
+    "latitude": 19.2355,
+    "longitude": 121.2293,
+    "depth_km": 31.11,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "69 km N of Namuac, Philippines"
+  },
+  {
+    "id": "us7000k8jz",
+    "origin_time": "2023-06-15T02:19:23.272000Z",
+    "latitude": 13.7629,
+    "longitude": 120.7203,
+    "depth_km": 112.0,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "Mindoro, Philippines"
+  },
+  {
+    "id": "us6000k1x2",
+    "origin_time": "2023-04-04T12:54:31.503000Z",
+    "latitude": 13.7318,
+    "longitude": 125.5376,
+    "depth_km": 10.0,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "124 km E of Gigmoto, Philippines"
+  },
+  {
+    "id": "us70005nbb",
+    "origin_time": "2019-09-29T02:02:51.883000Z",
+    "latitude": 5.6756,
+    "longitude": 126.5481,
+    "depth_km": 73.0,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "86 km SSE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us2000haxi",
+    "origin_time": "2018-09-08T07:16:49.620000Z",
+    "latitude": 7.2377,
+    "longitude": 126.4779,
+    "depth_km": 10.0,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "7 km WNW of Manay, Philippines"
+  },
+  {
+    "id": "us2000a77i",
+    "origin_time": "2017-08-11T05:28:25.790000Z",
+    "latitude": 14.0065,
+    "longitude": 120.7391,
+    "depth_km": 172.0,
+    "magnitude": 6.2,
+    "magnitude_type": "mww",
+    "region": "1 km SE of Tuy, Philippines"
+  },
+  {
+    "id": "us7000lfjr",
+    "origin_time": "2023-12-02T17:40:15.233000Z",
+    "latitude": 8.423,
+    "longitude": 126.722,
+    "depth_km": 36.091,
+    "magnitude": 6.1,
+    "magnitude_type": "mb",
+    "region": "41 km NE of Barcelona, Philippines"
+  },
+  {
+    "id": "us6000jp76",
+    "origin_time": "2023-02-15T18:10:08.107000Z",
+    "latitude": 12.3099,
+    "longitude": 123.8605,
+    "depth_km": 8.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "9 km NNE of Miaga, Philippines"
+  },
+  {
+    "id": "us6000hmz8",
+    "origin_time": "2022-05-21T21:50:48.047000Z",
+    "latitude": 14.0187,
+    "longitude": 120.6494,
+    "depth_km": 129.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "1 km S of Lian, Philippines"
+  },
+  {
+    "id": "us7000h373",
+    "origin_time": "2022-04-19T01:23:07.057000Z",
+    "latitude": 7.2852,
+    "longitude": 126.9533,
+    "depth_km": 19.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "41 km E of Santiago, Philippines"
+  },
+  {
+    "id": "us6000e0k5",
+    "origin_time": "2021-04-10T09:30:43.306000Z",
+    "latitude": 4.1322,
+    "longitude": 124.6443,
+    "depth_km": 300.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "167 km SSW of Sarangani, Philippines"
+  },
+  {
+    "id": "us7000crdx",
+    "origin_time": "2020-12-15T23:21:57.807000Z",
+    "latitude": 5.1789,
+    "longitude": 125.4212,
+    "depth_km": 14.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "25 km S of Sarangani, Philippines"
+  },
+  {
+    "id": "us70008ghw",
+    "origin_time": "2020-03-26T15:38:04.089000Z",
+    "latitude": 5.5669,
+    "longitude": 125.0521,
+    "depth_km": 59.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "27 km SW of Burias, Philippines"
+  },
+  {
+    "id": "us70003tl7",
+    "origin_time": "2019-05-31T10:12:32.876000Z",
+    "latitude": 6.2795,
+    "longitude": 126.479,
+    "depth_km": 98.72,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "34 km ESE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us1000dym9",
+    "origin_time": "2018-05-05T06:19:05.040000Z",
+    "latitude": 14.5708,
+    "longitude": 123.9192,
+    "depth_km": 18.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "64 km NNW of Pandan, Philippines"
+  },
+  {
+    "id": "us10002n6s",
+    "origin_time": "2015-07-03T06:43:21.540000Z",
+    "latitude": 10.1691,
+    "longitude": 125.8907,
+    "depth_km": 32.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "23 km NW of Santa Monica, Philippines"
+  },
+  {
+    "id": "usp000juy1",
+    "origin_time": "2012-11-02T18:17:32.730000Z",
+    "latitude": 9.219,
+    "longitude": 126.161,
+    "depth_km": 37.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "2 km NW of Tigao, Philippines"
+  },
+  {
+    "id": "usc000taik",
+    "origin_time": "2014-12-29T09:29:37.390000Z",
+    "latitude": 8.6341,
+    "longitude": 121.5213,
+    "depth_km": 8.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "122 km NNW of Siocon, Philippines"
+  },
+  {
+    "id": "us70003a63",
+    "origin_time": "2019-04-22T09:11:12.013000Z",
+    "latitude": 14.9538,
+    "longitude": 120.5149,
+    "depth_km": 21.84,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "3 km WSW of San Francisco, Philippines"
+  },
+  {
+    "id": "usc000f8be",
+    "origin_time": "2013-02-16T04:37:36.220000Z",
+    "latitude": 5.812,
+    "longitude": 125.748,
+    "depth_km": 105.0,
+    "magnitude": 6.1,
+    "magnitude_type": "mww",
+    "region": "16 km SE of Caburan, Philippines"
+  },
+  {
+    "id": "us7000m439",
+    "origin_time": "2024-03-08T09:11:45.110000Z",
+    "latitude": 5.8168,
+    "longitude": 126.9407,
+    "depth_km": 115.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "103 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us7000lgan",
+    "origin_time": "2023-12-02T20:52:15.877000Z",
+    "latitude": 8.4475,
+    "longitude": 126.7782,
+    "depth_km": 9.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "49 km NE of Barcelona, Philippines"
+  },
+  {
+    "id": "us7000lfwj",
+    "origin_time": "2023-12-03T14:35:56.830000Z",
+    "latitude": 8.732,
+    "longitude": 126.823,
+    "depth_km": 13.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "58 km E of Marihatag, Philippines"
+  },
+  {
+    "id": "us6000jkpr",
+    "origin_time": "2023-02-01T10:44:46.067000Z",
+    "latitude": 7.7431,
+    "longitude": 126.0566,
+    "depth_km": 19.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "1 km NW of Babag, Philippines"
+  },
+  {
+    "id": "us6000hywe",
+    "origin_time": "2022-06-30T18:40:36.938000Z",
+    "latitude": 19.0236,
+    "longitude": 121.3363,
+    "depth_km": 30.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "49 km NNE of Namuac, Philippines"
+  },
+  {
+    "id": "us7000h781",
+    "origin_time": "2022-05-05T08:21:15.666000Z",
+    "latitude": 6.5295,
+    "longitude": 127.1315,
+    "depth_km": 18.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "94 km SE of Lukatan, Philippines"
+  },
+  {
+    "id": "us6000hf49",
+    "origin_time": "2022-04-20T21:57:43.018000Z",
+    "latitude": 6.9686,
+    "longitude": 126.9241,
+    "depth_km": 19.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "50 km ESE of Manay, Philippines"
+  },
+  {
+    "id": "us6000g944",
+    "origin_time": "2021-12-04T23:47:55.581000Z",
+    "latitude": 4.0932,
+    "longitude": 128.1359,
+    "depth_km": 149.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "261 km N of Tobelo, Indonesia"
+  },
+  {
+    "id": "us6000df9r",
+    "origin_time": "2021-02-07T04:22:56.667000Z",
+    "latitude": 6.7693,
+    "longitude": 125.1011,
+    "depth_km": 16.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "9 km W of Magsaysay, Philippines"
+  },
+  {
+    "id": "usp000hddw",
+    "origin_time": "2010-05-31T10:16:00.230000Z",
+    "latitude": 6.948,
+    "longitude": 124.025,
+    "depth_km": 20.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mwc",
+    "region": "11 km SW of Rimpeso, Philippines"
+  },
+  {
+    "id": "usp000ju30",
+    "origin_time": "2012-10-17T04:42:30.400000Z",
+    "latitude": 4.232,
+    "longitude": 124.52,
+    "depth_km": 326.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "166 km SW of Sarangani, Philippines"
+  },
+  {
+    "id": "usp000jek9",
+    "origin_time": "2012-02-06T10:10:19.850000Z",
+    "latitude": 9.885,
+    "longitude": 123.095,
+    "depth_km": 9.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "0 km NW of Amdos, Philippines"
+  },
+  {
+    "id": "usp000h9yk",
+    "origin_time": "2010-03-25T05:29:24.720000Z",
+    "latitude": 13.827,
+    "longitude": 120.071,
+    "depth_km": 16.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mwc",
+    "region": "2 km SW of Tagbak, Philippines"
+  },
+  {
+    "id": "us70007jwn",
+    "origin_time": "2020-02-06T13:40:05.791000Z",
+    "latitude": 5.4543,
+    "longitude": 126.5692,
+    "depth_km": 19.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "109 km SSE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us60004w8x",
+    "origin_time": "2019-07-26T23:37:58.444000Z",
+    "latitude": 20.8373,
+    "longitude": 121.9744,
+    "depth_km": 9.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "43 km N of Basco, Philippines"
+  },
+  {
+    "id": "us2000i6mv",
+    "origin_time": "2018-11-04T07:55:29.280000Z",
+    "latitude": 7.7599,
+    "longitude": 123.867,
+    "depth_km": 600.71,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "10 km SSE of Sapad, Philippines"
+  },
+  {
+    "id": "us2000dus5",
+    "origin_time": "2018-04-05T03:53:38.410000Z",
+    "latitude": 6.8325,
+    "longitude": 126.7785,
+    "depth_km": 34.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "43 km ESE of Tarragona, Philippines"
+  },
+  {
+    "id": "us10008tp0",
+    "origin_time": "2017-05-20T01:06:14.250000Z",
+    "latitude": 9.3818,
+    "longitude": 123.9537,
+    "depth_km": 533.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "25 km S of Alburquerque, Philippines"
+  },
+  {
+    "id": "us20005hux",
+    "origin_time": "2016-04-13T18:21:52.730000Z",
+    "latitude": 7.7917,
+    "longitude": 122.0231,
+    "depth_km": 17.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "15 km NW of Siocon, Philippines"
+  },
+  {
+    "id": "usp000hy18",
+    "origin_time": "2011-03-20T08:26:09.580000Z",
+    "latitude": 18.994,
+    "longitude": 121.246,
+    "depth_km": 27.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "43 km NNE of Namuac, Philippines"
+  },
+  {
+    "id": "usp000jbmj",
+    "origin_time": "2011-11-30T00:27:06.990000Z",
+    "latitude": 15.455,
+    "longitude": 118.999,
+    "depth_km": 9.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "97 km W of Palauig, Philippines"
+  },
+  {
+    "id": "us1000jccx",
+    "origin_time": "2019-03-08T15:06:12.620000Z",
+    "latitude": 10.384,
+    "longitude": 126.006,
+    "depth_km": 30.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "40 km N of Santa Monica, Philippines"
+  },
+  {
+    "id": "us7000cfes",
+    "origin_time": "2020-11-15T22:37:43.690000Z",
+    "latitude": 8.7572,
+    "longitude": 126.2914,
+    "depth_km": 43.0,
+    "magnitude": 6.0,
+    "magnitude_type": "mww",
+    "region": "5 km S of Marihatag, Philippines"
+  },
+  {
+    "id": "us7000nhk8",
+    "origin_time": "2024-10-01T21:19:49.760000Z",
+    "latitude": 14.1621,
+    "longitude": 124.8171,
+    "depth_km": 10.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "62 km NE of Gigmoto, Philippines"
+  },
+  {
+    "id": "us6000lgpg",
+    "origin_time": "2023-10-19T18:58:51.126000Z",
+    "latitude": 7.4623,
+    "longitude": 126.3516,
+    "depth_km": 8.494,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "18 km WSW of Batiano, Philippines"
+  },
+  {
+    "id": "us7000ky3a",
+    "origin_time": "2023-09-26T01:39:43.416000Z",
+    "latitude": 4.7109,
+    "longitude": 127.5053,
+    "depth_km": 94.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "234 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us7000jhtd",
+    "origin_time": "2023-03-07T06:02:31.481000Z",
+    "latitude": 7.4941,
+    "longitude": 126.0567,
+    "depth_km": 16.051,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "6 km SE of Manat, Philippines"
+  },
+  {
+    "id": "us6000f5na",
+    "origin_time": "2021-08-13T15:08:31.218000Z",
+    "latitude": 13.7016,
+    "longitude": 120.7817,
+    "depth_km": 121.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "10 km WNW of Tingloy, Philippines"
+  },
+  {
+    "id": "usp000h9vc",
+    "origin_time": "2010-03-22T19:58:13.040000Z",
+    "latitude": 18.451,
+    "longitude": 120.742,
+    "depth_km": 32.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mwb",
+    "region": "9 km SSW of Bangui, Philippines"
+  },
+  {
+    "id": "usp000jmv2",
+    "origin_time": "2012-06-16T22:18:47.470000Z",
+    "latitude": 15.593,
+    "longitude": 119.563,
+    "depth_km": 28.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "37 km WSW of Bolitoc, Philippines"
+  },
+  {
+    "id": "usp000j5g5",
+    "origin_time": "2011-07-25T17:15:40.810000Z",
+    "latitude": 14.947,
+    "longitude": 120.043,
+    "depth_km": 35.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "Luzon, Philippines"
+  },
+  {
+    "id": "usp000hqnh",
+    "origin_time": "2010-12-08T06:47:15.880000Z",
+    "latitude": 7.481,
+    "longitude": 126.505,
+    "depth_km": 53.1,
+    "magnitude": 5.9,
+    "magnitude_type": "mwc",
+    "region": "6 km NW of San Luis, Philippines"
+  },
+  {
+    "id": "usp000h6pm",
+    "origin_time": "2010-01-27T18:49:33.620000Z",
+    "latitude": 13.639,
+    "longitude": 125.486,
+    "depth_km": 29.1,
+    "magnitude": 5.9,
+    "magnitude_type": "mwc",
+    "region": "117 km NNE of Cabodiongan, Philippines"
+  },
+  {
+    "id": "us70008tc8",
+    "origin_time": "2020-04-10T16:44:56.425000Z",
+    "latitude": 20.4677,
+    "longitude": 122.1097,
+    "depth_km": 160.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "14 km E of Basco, Philippines"
+  },
+  {
+    "id": "us700069f4",
+    "origin_time": "2019-11-18T13:22:10.121000Z",
+    "latitude": 7.6222,
+    "longitude": 124.9103,
+    "depth_km": 14.45,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "2 km N of Kadingilan, Philippines"
+  },
+  {
+    "id": "us60006470",
+    "origin_time": "2019-10-29T02:42:38.284000Z",
+    "latitude": 6.8659,
+    "longitude": 124.9846,
+    "depth_km": 10.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "8 km E of Bagontapay, Philippines"
+  },
+  {
+    "id": "us7000483i",
+    "origin_time": "2019-07-01T16:59:25.333000Z",
+    "latitude": 9.1702,
+    "longitude": 124.1922,
+    "depth_km": 533.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "48 km S of Valencia, Philippines"
+  },
+  {
+    "id": "us1000e26e",
+    "origin_time": "2018-05-10T18:02:28.960000Z",
+    "latitude": 6.8698,
+    "longitude": 123.762,
+    "depth_km": 535.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "29 km WNW of Gadung, Philippines"
+  },
+  {
+    "id": "us10008fsd",
+    "origin_time": "2017-04-08T07:09:23.180000Z",
+    "latitude": 13.7701,
+    "longitude": 120.9354,
+    "depth_km": 14.26,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "1 km NNW of Mabini, Philippines"
+  },
+  {
+    "id": "us20005fjj",
+    "origin_time": "2016-04-05T08:29:20.950000Z",
+    "latitude": 4.2073,
+    "longitude": 126.6515,
+    "depth_km": 35.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "186 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "usc000tejf",
+    "origin_time": "2015-01-10T19:32:00.320000Z",
+    "latitude": 14.7709,
+    "longitude": 120.2456,
+    "depth_km": 59.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "5 km NW of Mabayo, Philippines"
+  },
+  {
+    "id": "us2000jfb2",
+    "origin_time": "2019-02-08T11:55:07.830000Z",
+    "latitude": 9.8456,
+    "longitude": 126.5791,
+    "depth_km": 20.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "52 km E of Union, Philippines"
+  },
+  {
+    "id": "usb000ks1g",
+    "origin_time": "2013-11-03T11:03:38.400000Z",
+    "latitude": 4.6565,
+    "longitude": 123.3471,
+    "depth_km": 532.0,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "195 km SSW of Palimbang, Philippines"
+  },
+  {
+    "id": "usb000jjmy",
+    "origin_time": "2013-09-06T11:33:53.520000Z",
+    "latitude": 20.1721,
+    "longitude": 122.3193,
+    "depth_km": 175.23,
+    "magnitude": 5.9,
+    "magnitude_type": "mww",
+    "region": "47 km SE of Basco, Philippines"
+  },
+  {
+    "id": "us7000mrz8",
+    "origin_time": "2024-06-12T17:01:20.867000Z",
+    "latitude": 4.3762,
+    "longitude": 126.4544,
+    "depth_km": 39.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "158 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "us7000ly6w",
+    "origin_time": "2024-02-10T03:22:06.930000Z",
+    "latitude": 8.6822,
+    "longitude": 125.568,
+    "depth_km": 32.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "8 km W of Esperanza, Philippines"
+  },
+  {
+    "id": "us7000lges",
+    "origin_time": "2023-12-05T13:36:36.285000Z",
+    "latitude": 9.1609,
+    "longitude": 126.785,
+    "depth_km": 12.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "60 km ENE of Bacolod, Philippines"
+  },
+  {
+    "id": "us7000lfgr",
+    "origin_time": "2023-12-02T15:06:46.280000Z",
+    "latitude": 8.3198,
+    "longitude": 127.0017,
+    "depth_km": 61.655,
+    "magnitude": 5.8,
+    "magnitude_type": "mb",
+    "region": "65 km ENE of Barcelona, Philippines"
+  },
+  {
+    "id": "us6000j83l",
+    "origin_time": "2022-12-09T06:32:59.635000Z",
+    "latitude": 13.1588,
+    "longitude": 125.8253,
+    "depth_km": 9.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "96 km NE of Cabatuan, Philippines"
+  },
+  {
+    "id": "us6000iag5",
+    "origin_time": "2022-08-13T06:25:32.230000Z",
+    "latitude": 6.9062,
+    "longitude": 123.792,
+    "depth_km": 19.913,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "Moro Gulf, Mindanao, Philippines"
+  },
+  {
+    "id": "us6000eyfn",
+    "origin_time": "2021-07-23T20:57:18.713000Z",
+    "latitude": 13.7977,
+    "longitude": 120.7434,
+    "depth_km": 120.58,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "6 km SE of Hukay, Philippines"
+  },
+  {
+    "id": "us7000e28e",
+    "origin_time": "2021-05-12T01:09:27.067000Z",
+    "latitude": 13.5716,
+    "longitude": 120.8478,
+    "depth_km": 113.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "10 km SSW of Tingloy, Philippines"
+  },
+  {
+    "id": "usp000jekd",
+    "origin_time": "2012-02-06T11:33:36.980000Z",
+    "latitude": 9.821,
+    "longitude": 123.08,
+    "depth_km": 15.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "6 km WNW of Tiguib, Philippines"
+  },
+  {
+    "id": "usp000jgb6",
+    "origin_time": "2012-03-16T07:58:02.500000Z",
+    "latitude": 10.037,
+    "longitude": 125.633,
+    "depth_km": 18.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "9 km NNE of Dinagat, Philippines"
+  },
+  {
+    "id": "usp000hmd8",
+    "origin_time": "2010-09-30T09:00:24.460000Z",
+    "latitude": 19.706,
+    "longitude": 121.472,
+    "depth_km": 15.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mwc",
+    "region": "97 km SSW of Basco, Philippines"
+  },
+  {
+    "id": "usp000hgmj",
+    "origin_time": "2010-07-23T22:57:40.640000Z",
+    "latitude": 6.545,
+    "longitude": 123.431,
+    "depth_km": 611.5,
+    "magnitude": 5.8,
+    "magnitude_type": "mb",
+    "region": "66 km W of Bantogon, Philippines"
+  },
+  {
+    "id": "usp000hp57",
+    "origin_time": "2010-11-05T16:40:36.920000Z",
+    "latitude": 12.736,
+    "longitude": 123.054,
+    "depth_km": 10.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mwc",
+    "region": "24 km WSW of Mabiton, Philippines"
+  },
+  {
+    "id": "usp000hgmk",
+    "origin_time": "2010-07-23T22:59:48.930000Z",
+    "latitude": 7.319,
+    "longitude": 123.765,
+    "depth_km": 601.7,
+    "magnitude": 5.8,
+    "magnitude_type": "mb",
+    "region": "29 km W of Litayan, Philippines"
+  },
+  {
+    "id": "usb000pngz",
+    "origin_time": "2014-04-17T04:38:17.700000Z",
+    "latitude": 4.5162,
+    "longitude": 122.9351,
+    "depth_km": 572.92,
+    "magnitude": 5.8,
+    "magnitude_type": "mwb",
+    "region": "203 km SE of Tabiauan, Philippines"
+  },
+  {
+    "id": "us6000b4ug",
+    "origin_time": "2020-07-27T17:32:45.227000Z",
+    "latitude": 9.0183,
+    "longitude": 126.2681,
+    "depth_km": 43.39,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "3 km N of La Paz, Philippines"
+  },
+  {
+    "id": "us70004j9u",
+    "origin_time": "2019-07-12T20:42:55.276000Z",
+    "latitude": 9.3281,
+    "longitude": 126.043,
+    "depth_km": 14.29,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "7 km E of Cantilan, Philippines"
+  },
+  {
+    "id": "us10008g7h",
+    "origin_time": "2017-04-10T10:38:47.900000Z",
+    "latitude": 5.6754,
+    "longitude": 127.2013,
+    "depth_km": 13.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "136 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us10006k8f",
+    "origin_time": "2016-09-04T02:38:12.430000Z",
+    "latitude": 8.3989,
+    "longitude": 125.8874,
+    "depth_km": 16.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "7 km SE of Causwagan, Philippines"
+  },
+  {
+    "id": "us2000a4zc",
+    "origin_time": "2017-08-05T00:30:41.230000Z",
+    "latitude": 6.1147,
+    "longitude": 125.415,
+    "depth_km": 76.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "Mindanao, Philippines"
+  },
+  {
+    "id": "us10008gsq",
+    "origin_time": "2017-04-11T21:21:00.860000Z",
+    "latitude": 7.6766,
+    "longitude": 124.8119,
+    "depth_km": 8.28,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "8 km N of Osias, Philippines"
+  },
+  {
+    "id": "us100098gc",
+    "origin_time": "2017-07-10T01:41:48.220000Z",
+    "latitude": 10.9893,
+    "longitude": 124.784,
+    "depth_km": 7.1,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "5 km NW of San Pedro, Philippines"
+  },
+  {
+    "id": "us10003pnb",
+    "origin_time": "2015-10-19T13:50:41.620000Z",
+    "latitude": 13.8654,
+    "longitude": 120.6172,
+    "depth_km": 106.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "2 km W of Balitoc, Philippines"
+  },
+  {
+    "id": "usp000jrjh",
+    "origin_time": "2012-09-03T06:49:49.730000Z",
+    "latitude": 6.61,
+    "longitude": 123.875,
+    "depth_km": 12.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "19 km WNW of Bantogon, Philippines"
+  },
+  {
+    "id": "usp000jdgg",
+    "origin_time": "2012-01-14T16:36:21.040000Z",
+    "latitude": 19.202,
+    "longitude": 121.156,
+    "depth_km": 17.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "65 km N of Namuac, Philippines"
+  },
+  {
+    "id": "usp000h8fk",
+    "origin_time": "2010-03-02T02:51:21.310000Z",
+    "latitude": 18.182,
+    "longitude": 122.399,
+    "depth_km": 17.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mwc",
+    "region": "Luzon, Philippines"
+  },
+  {
+    "id": "us1000jb24",
+    "origin_time": "2019-03-06T00:13:00.800000Z",
+    "latitude": 8.5425,
+    "longitude": 126.9168,
+    "depth_km": 16.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "66 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "usb000g4ca",
+    "origin_time": "2013-04-10T20:20:26.800000Z",
+    "latitude": 20.722,
+    "longitude": 122.064,
+    "depth_km": 11.5,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "31 km NNE of Basco, Philippines"
+  },
+  {
+    "id": "usb000syg3",
+    "origin_time": "2014-11-21T03:29:11.390000Z",
+    "latitude": 20.6545,
+    "longitude": 120.0724,
+    "depth_km": 4.0,
+    "magnitude": 5.8,
+    "magnitude_type": "mww",
+    "region": "164 km SSW of Hengchun, Taiwan"
+  },
+  {
+    "id": "us7000nvpy",
+    "origin_time": "2024-12-03T18:54:41.788000Z",
+    "latitude": 18.5003,
+    "longitude": 120.7963,
+    "depth_km": 34.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "5 km SE of Bangui, Philippines"
+  },
+  {
+    "id": "us7000nul8",
+    "origin_time": "2024-11-27T21:58:45.297000Z",
+    "latitude": 15.4608,
+    "longitude": 120.8046,
+    "depth_km": 182.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "1 km NNE of Concepcion, Philippines"
+  },
+  {
+    "id": "us7000n7v7",
+    "origin_time": "2024-08-19T03:39:01.072000Z",
+    "latitude": 12.7182,
+    "longitude": 124.7335,
+    "depth_km": 48.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "21 km NNW of Bugko, Philippines"
+  },
+  {
+    "id": "us6000mvya",
+    "origin_time": "2024-05-03T10:16:23.573000Z",
+    "latitude": 10.8644,
+    "longitude": 125.3349,
+    "depth_km": 10.208,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "27 km SSW of Balangiga, Philippines"
+  },
+  {
+    "id": "us7000lhdb",
+    "origin_time": "2023-12-03T10:39:23.796000Z",
+    "latitude": 8.5597,
+    "longitude": 126.6174,
+    "depth_km": 45.264,
+    "magnitude": 5.7,
+    "magnitude_type": "mb",
+    "region": "37 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us7000lgd6",
+    "origin_time": "2023-12-05T09:10:03.799000Z",
+    "latitude": 9.0829,
+    "longitude": 126.6785,
+    "depth_km": 19.697,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "45 km ENE of Aras-asan, Philippines"
+  },
+  {
+    "id": "us7000lgct",
+    "origin_time": "2023-12-05T08:23:54.223000Z",
+    "latitude": 13.9089,
+    "longitude": 120.5645,
+    "depth_km": 75.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "6 km W of Talisay, Philippines"
+  },
+  {
+    "id": "us7000lg1q",
+    "origin_time": "2023-12-04T05:08:36.001000Z",
+    "latitude": 8.8354,
+    "longitude": 126.6446,
+    "depth_km": 27.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "37 km E of Aras-asan, Philippines"
+  },
+  {
+    "id": "us7000lfj2",
+    "origin_time": "2023-12-02T16:53:08.675000Z",
+    "latitude": 8.4005,
+    "longitude": 126.8647,
+    "depth_km": 46.557,
+    "magnitude": 5.7,
+    "magnitude_type": "mb",
+    "region": "54 km ENE of Barcelona, Philippines"
+  },
+  {
+    "id": "us7000lfif",
+    "origin_time": "2023-12-02T16:19:46.488000Z",
+    "latitude": 8.3677,
+    "longitude": 126.7855,
+    "depth_km": 52.821,
+    "magnitude": 5.7,
+    "magnitude_type": "mb",
+    "region": "45 km ENE of Barcelona, Philippines"
+  },
+  {
+    "id": "us7000l89a",
+    "origin_time": "2023-11-02T06:50:25.384000Z",
+    "latitude": 11.4081,
+    "longitude": 125.875,
+    "depth_km": 13.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "29 km ENE of Hernani, Philippines"
+  },
+  {
+    "id": "us6000lcpc",
+    "origin_time": "2023-10-04T03:35:10.800000Z",
+    "latitude": 19.2007,
+    "longitude": 121.2365,
+    "depth_km": 27.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "Babuyan Islands region, Philippines"
+  },
+  {
+    "id": "us7000i7b8",
+    "origin_time": "2022-09-12T08:14:39.695000Z",
+    "latitude": 6.1524,
+    "longitude": 127.6087,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "160 km E of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us7000fen1",
+    "origin_time": "2021-09-26T17:12:05.243000Z",
+    "latitude": 13.8941,
+    "longitude": 120.5097,
+    "depth_km": 83.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "12 km W of Talisay, Philippines"
+  },
+  {
+    "id": "us6000f4k8",
+    "origin_time": "2021-08-12T15:53:28.451000Z",
+    "latitude": 6.2918,
+    "longitude": 127.3033,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "124 km E of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us7000ecyk",
+    "origin_time": "2021-06-14T14:38:41.447000Z",
+    "latitude": 7.7102,
+    "longitude": 124.967,
+    "depth_km": 5.86,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "5 km NW of Don Carlos, Philippines"
+  },
+  {
+    "id": "us6000dfgj",
+    "origin_time": "2021-02-08T00:00:40.820000Z",
+    "latitude": 5.688,
+    "longitude": 127.1064,
+    "depth_km": 35.23,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "126 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us20003fkb",
+    "origin_time": "2015-09-02T01:18:29.070000Z",
+    "latitude": 4.4132,
+    "longitude": 124.6314,
+    "depth_km": 296.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "143 km SW of Sarangani, Philippines"
+  },
+  {
+    "id": "us10007er7",
+    "origin_time": "2016-12-04T05:24:05.400000Z",
+    "latitude": 4.5051,
+    "longitude": 127.8342,
+    "depth_km": 139.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "275 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "usp000jvjx",
+    "origin_time": "2012-11-14T05:21:42.470000Z",
+    "latitude": 9.982,
+    "longitude": 122.472,
+    "depth_km": 40.9,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "1 km W of Kaliling, Philippines"
+  },
+  {
+    "id": "usp000jdm6",
+    "origin_time": "2012-01-17T12:55:34.720000Z",
+    "latitude": 11.177,
+    "longitude": 125.837,
+    "depth_km": 20.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "19 km E of Salcedo, Philippines"
+  },
+  {
+    "id": "usp000jmsf",
+    "origin_time": "2012-06-15T01:14:07.520000Z",
+    "latitude": 5.719,
+    "longitude": 126.354,
+    "depth_km": 41.4,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "73 km SSE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "usp000j192",
+    "origin_time": "2011-05-09T19:13:25.920000Z",
+    "latitude": 5.343,
+    "longitude": 126.415,
+    "depth_km": 28.8,
+    "magnitude": 5.7,
+    "magnitude_type": "mwc",
+    "region": "105 km E of Sarangani, Philippines"
+  },
+  {
+    "id": "usp000h7q6",
+    "origin_time": "2010-02-26T08:37:00.250000Z",
+    "latitude": 6.484,
+    "longitude": 126.802,
+    "depth_km": 92.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mwc",
+    "region": "67 km SE of Bobon, Philippines"
+  },
+  {
+    "id": "usc000r948",
+    "origin_time": "2014-05-30T15:26:14.180000Z",
+    "latitude": 9.3864,
+    "longitude": 126.4726,
+    "depth_km": 14.53,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "33 km ENE of Cortes, Philippines"
+  },
+  {
+    "id": "us1000ehes",
+    "origin_time": "2018-06-02T16:28:59.560000Z",
+    "latitude": 4.5872,
+    "longitude": 126.6573,
+    "depth_km": 23.1,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "160 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "us6000b7ai",
+    "origin_time": "2020-07-31T06:06:41.589000Z",
+    "latitude": 8.5416,
+    "longitude": 126.5987,
+    "depth_km": 28.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "34 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us70005dza",
+    "origin_time": "2019-09-10T05:39:24.000000Z",
+    "latitude": 6.6371,
+    "longitude": 126.4167,
+    "depth_km": 48.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "26 km SSE of Tamisan, Philippines"
+  },
+  {
+    "id": "us60004wav",
+    "origin_time": "2019-07-27T01:24:44.681000Z",
+    "latitude": 20.754,
+    "longitude": 122.0083,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "34 km N of Basco, Philippines"
+  },
+  {
+    "id": "us2000fvnq",
+    "origin_time": "2018-07-03T09:59:54.580000Z",
+    "latitude": 5.8959,
+    "longitude": 125.1334,
+    "depth_km": 97.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "7 km E of Tinoto, Philippines"
+  },
+  {
+    "id": "us1000bx7a",
+    "origin_time": "2017-12-28T17:20:19.350000Z",
+    "latitude": 4.0803,
+    "longitude": 126.7919,
+    "depth_km": 23.79,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "207 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "us2000atpb",
+    "origin_time": "2017-09-23T20:47:06.760000Z",
+    "latitude": 7.5618,
+    "longitude": 124.7428,
+    "depth_km": 8.18,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "3 km E of Malinao, Philippines"
+  },
+  {
+    "id": "us10008gkz",
+    "origin_time": "2017-04-11T14:42:16.530000Z",
+    "latitude": 5.7068,
+    "longitude": 127.0949,
+    "depth_km": 12.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "124 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "us1000870s",
+    "origin_time": "2017-03-05T00:08:18.010000Z",
+    "latitude": 9.8311,
+    "longitude": 125.4961,
+    "depth_km": 10.51,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "4 km N of Surigao, Philippines"
+  },
+  {
+    "id": "us1000e1yr",
+    "origin_time": "2018-05-10T11:56:59.150000Z",
+    "latitude": 10.1723,
+    "longitude": 125.6372,
+    "depth_km": 29.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "19 km SSE of Tubajon, Philippines"
+  },
+  {
+    "id": "us10008g4x",
+    "origin_time": "2017-04-10T00:43:54.580000Z",
+    "latitude": 13.0426,
+    "longitude": 125.3617,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "54 km NE of Cabodiongan, Philippines"
+  },
+  {
+    "id": "us20002q2b",
+    "origin_time": "2015-06-15T21:04:24.670000Z",
+    "latitude": 4.1537,
+    "longitude": 125.8447,
+    "depth_km": 136.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "144 km SSE of Sarangani, Philippines"
+  },
+  {
+    "id": "usc000tszg",
+    "origin_time": "2015-02-25T01:31:41.500000Z",
+    "latitude": 6.0816,
+    "longitude": 119.8398,
+    "depth_km": 9.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "81 km WSW of Pandan Niog, Philippines"
+  },
+  {
+    "id": "usp000jrky",
+    "origin_time": "2012-09-03T19:44:22.360000Z",
+    "latitude": 7.905,
+    "longitude": 125.044,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mwc",
+    "region": "5 km W of NIA Valencia, Philippines"
+  },
+  {
+    "id": "usp000j220",
+    "origin_time": "2011-05-22T16:42:24.480000Z",
+    "latitude": 13.595,
+    "longitude": 120.754,
+    "depth_km": 148.6,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "14 km WSW of Tingloy, Philippines"
+  },
+  {
+    "id": "us70003gig",
+    "origin_time": "2019-05-04T01:05:09.527000Z",
+    "latitude": 12.3713,
+    "longitude": 120.9321,
+    "depth_km": 10.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "8 km SW of San Agustin, Philippines"
+  },
+  {
+    "id": "us2000j47l",
+    "origin_time": "2019-01-15T20:03:20.260000Z",
+    "latitude": 5.8113,
+    "longitude": 126.8985,
+    "depth_km": 61.83,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "100 km SE of Pondaguitan, Philippines"
+  },
+  {
+    "id": "usc000luwe",
+    "origin_time": "2013-12-31T20:01:06.530000Z",
+    "latitude": 19.1181,
+    "longitude": 120.2719,
+    "depth_km": 10.95,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "78 km NNW of Davila, Philippines"
+  },
+  {
+    "id": "usb000kdj6",
+    "origin_time": "2013-10-15T08:42:49.580000Z",
+    "latitude": 9.7931,
+    "longitude": 123.6885,
+    "depth_km": 16.01,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "11 km W of Loon, Philippines"
+  },
+  {
+    "id": "us7000bk82",
+    "origin_time": "2020-09-09T07:18:40.291000Z",
+    "latitude": 4.1773,
+    "longitude": 126.6447,
+    "depth_km": 17.0,
+    "magnitude": 5.7,
+    "magnitude_type": "mww",
+    "region": "188 km SE of Sarangani, Philippines"
+  },
+  {
+    "id": "us6000m45x",
+    "origin_time": "2024-01-17T12:32:01.191000Z",
+    "latitude": 8.558,
+    "longitude": 126.5225,
+    "depth_km": 39.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "29 km NE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us7000lgzs",
+    "origin_time": "2023-12-02T17:42:16.957000Z",
+    "latitude": 8.4261,
+    "longitude": 126.5207,
+    "depth_km": 79.813,
+    "magnitude": 5.6,
+    "magnitude_type": "mb",
+    "region": "21 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us7000lfus",
+    "origin_time": "2023-12-03T10:54:55.054000Z",
+    "latitude": 8.5622,
+    "longitude": 126.862,
+    "depth_km": 36.128,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "61 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us7000lfk5",
+    "origin_time": "2023-12-02T17:55:28.180000Z",
+    "latitude": 8.6642,
+    "longitude": 126.7521,
+    "depth_km": 64.275,
+    "magnitude": 5.6,
+    "magnitude_type": "mb",
+    "region": "52 km ESE of Marihatag, Philippines"
+  },
+  {
+    "id": "us7000lfia",
+    "origin_time": "2023-12-02T16:17:01.047000Z",
+    "latitude": 8.4904,
+    "longitude": 126.7396,
+    "depth_km": 44.034,
+    "magnitude": 5.6,
+    "magnitude_type": "mb",
+    "region": "46 km ENE of Hinatuan, Philippines"
+  },
+  {
+    "id": "us7000jm20",
+    "origin_time": "2023-03-22T23:31:53.445000Z",
+    "latitude": 19.2125,
+    "longitude": 121.188,
+    "depth_km": 17.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "66 km N of Namuac, Philippines"
+  },
+  {
+    "id": "us7000jhuv",
+    "origin_time": "2023-03-07T08:47:41.810000Z",
+    "latitude": 7.6315,
+    "longitude": 126.2526,
+    "depth_km": 10.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "13 km ENE of Bantacan, Philippines"
+  },
+  {
+    "id": "us6000j88f",
+    "origin_time": "2022-12-09T20:01:56.492000Z",
+    "latitude": 6.4472,
+    "longitude": 126.1762,
+    "depth_km": 72.166,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "6 km ESE of Nangan, Philippines"
+  },
+  {
+    "id": "us7000h74t",
+    "origin_time": "2022-05-04T21:41:06.134000Z",
+    "latitude": 6.4879,
+    "longitude": 127.0565,
+    "depth_km": 19.82,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "90 km ESE of Bobon, Philippines"
+  },
+  {
+    "id": "us7000gzcf",
+    "origin_time": "2022-04-03T10:24:54.783000Z",
+    "latitude": 9.2559,
+    "longitude": 126.6946,
+    "depth_km": 17.04,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "55 km E of Cortes, Philippines"
+  },
+  {
+    "id": "us7000f4kz",
+    "origin_time": "2021-08-27T10:22:26.052000Z",
+    "latitude": 5.671,
+    "longitude": 125.0293,
+    "depth_km": 54.5,
+    "magnitude": 5.6,
+    "magnitude_type": "mww",
+    "region": "20 km S of Malbang, Philippines"
+  },
+  {
+    "id": "usp000jrbm",
+    "origin_time": "2012-08-31T23:37:58.350000Z",
+    "latitude": 10.388,
+    "longitude": 126.719,
+    "depth_km": 40.3,
+    "magnitude": 5.6,
+    "magnitude_type": "mwc",
+    "region": "84 km ENE of Santa Monica, Philippines"
+  },
+  {
+    "id": "usp000jfum",
+    "origin_time": "2012-03-05T23:06:30.880000Z",
+    "latitude": 12.354,
+    "longitude": 123.7,
+    "depth_km": 37.3,
+    "magnitude": 5.6,
+    "magnitude_type": "mwc",
+    "region": "5 km ENE of Mobo, Philippines"
+  },
+  {
+    "id": "usp000jek2",
+    "origin_time": "2012-02-06T04:19:59.910000Z",
+    "latitude": 10.092,
+    "longitude": 123.227,
+    "depth_km": 10.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mwc",
+    "region": "3 km WNW of McKinley, Philippines"
+  },
+  {
+    "id": "usp000hdsq",
+    "origin_time": "2010-06-10T02:13:17.100000Z",
+    "latitude": 7.363,
+    "longitude": 126.905,
+    "depth_km": 15.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mwb",
+    "region": "36 km ESE of Baculin, Philippines"
+  },
+  {
+    "id": "usp000hr2z",
+    "origin_time": "2010-12-18T05:06:21.690000Z",
+    "latitude": 10.409,
+    "longitude": 126.156,
+    "depth_km": 14.0,
+    "magnitude": 5.6,
+    "magnitude_type": "mwc",
+    "region": "44 km NNE of Santa Monica, Philippines"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "within_event": {
+    "test": "within_event",
+    "results": [
+      {
+        "event": "wavefield_20100723_usp000hgmd_M7.3",
+        "corr_p": 0.000548770805513571,
+        "corr_s": -0.024530921960525243
+      },
+      {
+        "event": "wavefield_20100723_usp000hgmh_M7.6",
+        "corr_p": 0.01511680904099517,
+        "corr_s": 0.002819878443341124
+      },
+      {
+        "event": "wavefield_20100723_usp000hgmq_M7.5",
+        "corr_p": -0.005832184886741231,
+        "corr_s": 0.0012884925690425518
+      },
+      {
+        "event": "wavefield_20100724_usp000hgnj_M6.6",
+        "corr_p": -0.002317957018754065,
+        "corr_s": 0.00852885614830414
+      },
+      {
+        "event": "wavefield_20100729_usp000hh3f_M6.6",
+        "corr_p": -0.021359345809234064,
+        "corr_s": -0.005137344637549966
+      }
+    ],
+    "avg_corr_p": -0.0027687815736441236,
+    "avg_corr_s": -0.003406207887477479
+  },
+  "pga": {
+    "test": "pga_prediction",
+    "corr_p": 0.4323079435585105,
+    "corr_s": 0.2169637959575199,
+    "n_train_events": 40,
+    "n_test_events": 10
+  },
+  "ps_ratio": {
+    "test": "ps_ratio",
+    "correlation": 0.0,
+    "error": "no_data"
+  },
+  "classification": {
+    "test": "classification",
+    "accuracy_p": 0.7544729113578796,
+    "accuracy_s": 0.7408145666122437,
+    "baseline_p": 0.7544728815555573,
+    "baseline_s": 0.762136310338974
+  },
+  "overfit": {
+    "test": "overfit_single",
+    "event": "wavefield_20100723_usp000hgmd_M7.3",
+    "final_mse": 0.9278534650802612,
+    "corr_p": NaN,
+    "corr_s": NaN
+  }
+}

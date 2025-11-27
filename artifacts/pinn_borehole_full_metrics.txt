@@ -1,0 +1,17 @@
+BOREHOLE-ENHANCED INVERSION EVALUATION
+======================================================================
+
+Checkpoint: artifacts/pinn_borehole_full.pt
+Evaluation depth: 0.000 km
+
+P-wave velocity (c_P):
+  Correlation (r):       0.0045
+  Variance recovery:       0.00%
+  RMSE:                  0.9418 km/s
+  Mean bias:            -0.4969 km/s
+
+S-wave velocity (c_S):
+  Correlation (r):      -0.0978
+  Variance recovery:       0.00%
+  RMSE:                  1.4483 km/s
+  Mean bias:             1.3920 km/s

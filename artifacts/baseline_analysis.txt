@@ -1,0 +1,21 @@
+======================================================================
+BASELINE CHECKERBOARD INVERSION ANALYSIS
+======================================================================
+Method: MLP + TV regularization + decoupled elastic waves
+Configuration: λ_data=1000, λ_TV=1.0, 5000 epochs
+======================================================================
+❌ 10km: Results file not found
+❌ 25km: Results file not found
+
+============================================================
+BASELINE RESULTS: 40km Blocks
+============================================================
+Correlation (P-wave):     0.0000
+Correlation (S-wave):     0.0000
+RMSE (P-wave):            0.0000 km/s
+RMSE (S-wave):            0.0000 km/s
+SSIM (P-wave):            0.0000
+SSIM (S-wave):            0.0000
+Recovery % (P-wave):      0.0%
+Recovery % (S-wave):      0.0%
+❌ 40km: Error loading results: 'inverted_c_P'

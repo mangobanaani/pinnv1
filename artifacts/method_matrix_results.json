@@ -1,0 +1,1951 @@
+{
+  "n_train": 40,
+  "epochs": 1000,
+  "n_combinations": 162,
+  "results": [
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9528004242165421,
+      "r_S": 0.9325358584571503,
+      "r_avg": 0.9426681413368462
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9507497826241866,
+      "r_S": 0.9172517264864671,
+      "r_avg": 0.9340007545553268
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.942162088277423,
+      "r_S": 0.9233807595214518,
+      "r_avg": 0.9327714238994373
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.940247708899503,
+      "r_S": 0.917223515178318,
+      "r_avg": 0.9287356120389105
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.9391602293412055,
+      "r_S": 0.9144688666341794,
+      "r_avg": 0.9268145479876924
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.9376514718613247,
+      "r_S": 0.9132940588559788,
+      "r_avg": 0.9254727653586517
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9308530833777622,
+      "r_S": 0.9167041482243796,
+      "r_avg": 0.9237786158010709
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9289448193808428,
+      "r_S": 0.8965740970849388,
+      "r_avg": 0.9127594582328908
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.9158495897218821,
+      "r_S": 0.904016461503455,
+      "r_avg": 0.9099330256126685
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.9255594004454266,
+      "r_S": 0.8888234868063232,
+      "r_avg": 0.9071914436258749
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9408178983751974,
+      "r_S": 0.8680937671465505,
+      "r_avg": 0.9044558327608739
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9139227457704013,
+      "r_S": 0.891072565055315,
+      "r_avg": 0.9024976554128581
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.916081445107179,
+      "r_S": 0.8639834247033167,
+      "r_avg": 0.8900324349052479
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.9160243749280357,
+      "r_S": 0.861464256455909,
+      "r_avg": 0.8887443156919723
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9076411347976235,
+      "r_S": 0.869055675369649,
+      "r_avg": 0.8883484050836363
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8894926789441103,
+      "r_S": 0.8601819776001645,
+      "r_avg": 0.8748373282721373
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.916584090189177,
+      "r_S": 0.8285152309732089,
+      "r_avg": 0.8725496605811929
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8923468019246056,
+      "r_S": 0.852673358887248,
+      "r_avg": 0.8725100804059268
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.9155416985212969,
+      "r_S": 0.8267339022403859,
+      "r_avg": 0.8711378003808414
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.8907740442918102,
+      "r_S": 0.8446802563275339,
+      "r_avg": 0.867727150309672
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.9135915647787645,
+      "r_S": 0.8200550728751597,
+      "r_avg": 0.8668233188269621
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.9066574606918255,
+      "r_S": 0.8100968525702892,
+      "r_avg": 0.8583771566310574
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8648734640205908,
+      "r_S": 0.8313410119453682,
+      "r_avg": 0.8481072379829795
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.8960557677629907,
+      "r_S": 0.7997223413402482,
+      "r_avg": 0.8478890545516194
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.8729750128113533,
+      "r_S": 0.8208466832989245,
+      "r_avg": 0.8469108480551388
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.8826266702371579,
+      "r_S": 0.8062044263131302,
+      "r_avg": 0.8444155482751441
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.8851596148986765,
+      "r_S": 0.7944854593394869,
+      "r_avg": 0.8398225371190817
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8667149975665028,
+      "r_S": 0.7981168328499699,
+      "r_avg": 0.8324159152082364
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.8590367197067358,
+      "r_S": 0.7953625461921837,
+      "r_avg": 0.8271996329494598
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8670274046578919,
+      "r_S": 0.7339593828738148,
+      "r_avg": 0.8004933937658534
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.8487093688275791,
+      "r_S": 0.7453215552753909,
+      "r_avg": 0.797015462051485
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.8139497150064228,
+      "r_S": 0.7223607471366138,
+      "r_avg": 0.7681552310715183
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.84560442040828,
+      "r_S": 0.6851499164896405,
+      "r_avg": 0.7653771684489603
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.8253178789528637,
+      "r_S": 0.6814750796649638,
+      "r_avg": 0.7533964793089137
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.73418109053783,
+      "r_S": 0.6479815157646152,
+      "r_avg": 0.6910813031512226
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.7031012951138207,
+      "r_S": 0.6665988379567471,
+      "r_avg": 0.6848500665352839
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.7587960073223506,
+      "r_S": 0.5770161789617956,
+      "r_avg": 0.667906093142073
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.588612431651345,
+      "r_S": 0.5399319782226379,
+      "r_avg": 0.5642722049369915
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.49610086654142205,
+      "r_S": 0.4177881688493814,
+      "r_avg": 0.45694451769540173
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.47324673378174614,
+      "r_S": 0.44016344278643094,
+      "r_avg": 0.4567050882840885
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.4746912859494706,
+      "r_S": 0.42523977250559547,
+      "r_avg": 0.449965529227533
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.38774227049915705,
+      "r_S": 0.36713557160823157,
+      "r_avg": 0.3774389210536943
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.3527000922623093,
+      "r_S": 0.3389431053757524,
+      "r_avg": 0.34582159881903085
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.320131534437057,
+      "r_S": 0.3104876385180594,
+      "r_avg": 0.3153095864775582
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.33340713517077597,
+      "r_S": 0.2897618109329898,
+      "r_avg": 0.31158447305188286
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.3092694152708014,
+      "r_S": 0.2928921992374587,
+      "r_avg": 0.30108080725413
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.22336850834506203,
+      "r_S": 0.34612278647433586,
+      "r_avg": 0.28474564740969893
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.2907135452652922,
+      "r_S": 0.2733382877115846,
+      "r_avg": 0.2820259164884384
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.2896308563530392,
+      "r_S": 0.27193796975404066,
+      "r_avg": 0.28078441305353996
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.19770698465852998,
+      "r_S": 0.33512730875638597,
+      "r_avg": 0.266417146707458
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.26502590148487093,
+      "r_S": 0.2638451969249255,
+      "r_avg": 0.2644355492048982
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.2022554396806546,
+      "r_S": 0.3234590707053218,
+      "r_avg": 0.2628572551929882
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.2719989389313113,
+      "r_S": 0.25211037175557277,
+      "r_avg": 0.262054655343442
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.28594095809935327,
+      "r_S": 0.22763082806674156,
+      "r_avg": 0.25678589308304745
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.27268587109029374,
+      "r_S": 0.22475987747639753,
+      "r_avg": 0.24872287428334564
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.2739315230339402,
+      "r_S": 0.2147374554228111,
+      "r_avg": 0.24433448922837564
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.2862722917027291,
+      "r_S": 0.19903364181454222,
+      "r_avg": 0.24265296675863568
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.23638895209322272,
+      "r_S": 0.22665345472746184,
+      "r_avg": 0.23152120341034227
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.2460966202775991,
+      "r_S": 0.19646135251869543,
+      "r_avg": 0.22127898639814725
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.20569999398544328,
+      "r_S": 0.23030539377518391,
+      "r_avg": 0.2180026938803136
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.24733226365360642,
+      "r_S": 0.18816198850928065,
+      "r_avg": 0.21774712608144353
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.2316411764732529,
+      "r_S": 0.19517940605984643,
+      "r_avg": 0.21341029126654967
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.19181754197639736,
+      "r_S": 0.2259501133084041,
+      "r_avg": 0.2088838276424007
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.15968932694814755,
+      "r_S": 0.25592125286411294,
+      "r_avg": 0.20780528990613023
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.20963863087115858,
+      "r_S": 0.20566842134891455,
+      "r_avg": 0.20765352611003657
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.1889879494547562,
+      "r_S": 0.22502665484846524,
+      "r_avg": 0.20700730215161073
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.25131383928220746,
+      "r_S": 0.15944417263390565,
+      "r_avg": 0.20537900595805655
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.22680042856013283,
+      "r_S": 0.18232456627452798,
+      "r_avg": 0.2045624974173304
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.10657167767184542,
+      "r_S": 0.2617871128680031,
+      "r_avg": 0.18417939526992427
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.16373458699355198,
+      "r_S": 0.1935447455988904,
+      "r_avg": 0.1786396662962212
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.1866201567331725,
+      "r_S": 0.1568895116802296,
+      "r_avg": 0.17175483420670107
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.2225447112203045,
+      "r_S": 0.11586820130091094,
+      "r_avg": 0.1692064562606077
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.11783611219777726,
+      "r_S": 0.20220322777963012,
+      "r_avg": 0.1600196699887037
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.18750534207371794,
+      "r_S": 0.12373728059372872,
+      "r_avg": 0.15562131133372334
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.19098804054084126,
+      "r_S": 0.11885447999149976,
+      "r_avg": 0.1549212602661705
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.1276397981612644,
+      "r_S": 0.17985537010499786,
+      "r_avg": 0.1537475841331311
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.14219137580950622,
+      "r_S": 0.1598564350946874,
+      "r_avg": 0.15102390545209682
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.15312496188937838,
+      "r_S": 0.14886031395932778,
+      "r_avg": 0.15099263792435308
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.09015027613005086,
+      "r_S": 0.20885007001435393,
+      "r_avg": 0.1495001730722024
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.15395179039342816,
+      "r_S": 0.1394630404069239,
+      "r_avg": 0.146707415400176
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.22490968941279726,
+      "r_S": 0.06752366385376675,
+      "r_avg": 0.146216676633282
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.12197347947861276,
+      "r_S": 0.1542865737511917,
+      "r_avg": 0.13813002661490223
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.0829956633824201,
+      "r_S": 0.1810605855746898,
+      "r_avg": 0.13202812447855494
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.03390136407015072,
+      "r_S": 0.2173749643968577,
+      "r_avg": 0.1256381642335042
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.1012252966676221,
+      "r_S": 0.14589865188150936,
+      "r_avg": 0.12356197427456572
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.14792152676930514,
+      "r_S": 0.09539571057393612,
+      "r_avg": 0.12165861867162063
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.08638742773065898,
+      "r_S": 0.1568863349672522,
+      "r_avg": 0.12163688134895559
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.09397013215889803,
+      "r_S": 0.13628297925944438,
+      "r_avg": 0.11512655570917121
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.10143186666296039,
+      "r_S": 0.12372974568097579,
+      "r_avg": 0.11258080617196808
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.13941210888288152,
+      "r_S": 0.06523709361298764,
+      "r_avg": 0.10232460124793458
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.07071798424913986,
+      "r_S": 0.12216318055647692,
+      "r_avg": 0.0964405824028084
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.13916044720420578,
+      "r_S": 0.042716477845677066,
+      "r_avg": 0.09093846252494142
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.02288839569021243,
+      "r_S": 0.1362020127352179,
+      "r_avg": 0.07954520421271516
+    },
+    {
+      "config": {
+        "target": "GMPE_residual",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.06709369454781695,
+      "r_S": 0.08942072690147412,
+      "r_avg": 0.07825721072464553
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.11981456236388312,
+      "r_S": 0.027765867412060337,
+      "r_avg": 0.07379021488797173
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.21150792307458885,
+      "r_S": -0.06659341305437091,
+      "r_avg": 0.07245725501010897
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.049460331182617355,
+      "r_S": 0.09381118039378097,
+      "r_avg": 0.07163575578819917
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.01952428896357231,
+      "r_S": 0.16050217451141877,
+      "r_avg": 0.07048894277392323
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.03085576461347257,
+      "r_S": 0.10967829608332956,
+      "r_avg": 0.07026703034840107
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.018956315166799357,
+      "r_S": 0.12129276719408565,
+      "r_avg": 0.0701245411804425
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.10243640411225197,
+      "r_S": 0.031056449264655287,
+      "r_avg": 0.06674642668845363
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.05654291337058834,
+      "r_S": 0.07402946612857168,
+      "r_avg": 0.06528618974958
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.06895613712231709,
+      "r_S": 0.05985248821474544,
+      "r_avg": 0.06440431266853126
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.07651827819195701,
+      "r_S": 0.05097572747664749,
+      "r_avg": 0.06374700283430225
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.1031651684654738,
+      "r_S": 0.02194669585523979,
+      "r_avg": 0.06255593216035679
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.09502660163381753,
+      "r_S": 0.01915472889355296,
+      "r_avg": 0.057090665263685246
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.015507282694116645,
+      "r_S": 0.08889226798289421,
+      "r_avg": 0.05219977533850543
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.0010658133152843874,
+      "r_S": 0.09719453956408548,
+      "r_avg": 0.04806436312440055
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.16188293260047032,
+      "r_S": -0.07584607665831081,
+      "r_avg": 0.043018427971079756
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.0825148295065482,
+      "r_S": 0.001339318872952464,
+      "r_avg": 0.041927074189750335
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.0314843710071531,
+      "r_S": 0.051902444734776974,
+      "r_avg": 0.04169340787096504
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.010416594210163188,
+      "r_S": 0.06953023583053561,
+      "r_avg": 0.0399734150203494
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.07581895690513747,
+      "r_S": 0.002808377974761506,
+      "r_avg": 0.03931366743994949
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.050286838811655486,
+      "r_S": 0.02461221115012379,
+      "r_avg": 0.03744952498088964
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.013261597584394524,
+      "r_S": 0.05403050866862701,
+      "r_avg": 0.03364605312651077
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": 0.013640981185888973,
+      "r_S": 0.05299911185729741,
+      "r_avg": 0.03332004652159319
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.060909096188353225,
+      "r_S": 0.002068714328723826,
+      "r_avg": 0.03148890525853853
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.007085899636322462,
+      "r_S": 0.06873679642697672,
+      "r_avg": 0.03082544839532713
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": 0.01024602631804539,
+      "r_S": 0.050486742309055366,
+      "r_avg": 0.030366384313550376
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.029987218128313196,
+      "r_S": 0.08504854690855965,
+      "r_avg": 0.027530664390123225
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.022948187675502683,
+      "r_S": 0.025102958894226313,
+      "r_avg": 0.024025573284864498
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.04964037444728279,
+      "r_S": 0.09079384091276112,
+      "r_avg": 0.020576733232739165
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.10765021853812598,
+      "r_S": -0.0665515884362338,
+      "r_avg": 0.020549315050946093
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.009225121848725157,
+      "r_S": 0.02312923328434348,
+      "r_avg": 0.016177177566534317
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.028070218275232903,
+      "r_S": -0.00028559442055005584,
+      "r_avg": 0.013892311927341423
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.022043982292498977,
+      "r_S": 0.03679050149927185,
+      "r_avg": 0.007373259603386436
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.006960383457451078,
+      "r_S": 0.001071734319557159,
+      "r_avg": 0.004016058888504119
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.048610749371938544,
+      "r_S": -0.04255191561462246,
+      "r_avg": 0.003029416878658042
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.06431044898566363,
+      "r_S": 0.053883900577263534,
+      "r_avg": -0.005213274204200046
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.179758100165471,
+      "r_S": 0.1658031912936415,
+      "r_avg": -0.006977454435914757
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.06772432331458726,
+      "r_S": 0.05027846662551693,
+      "r_avg": -0.008722928344535166
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": 0.09819447317719744,
+      "r_S": -0.1348268925368022,
+      "r_avg": -0.018316209679802374
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": 0.11304214079874304,
+      "r_S": -0.15657341781144812,
+      "r_avg": -0.02176563850635254
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.029628487880089677,
+      "r_S": -0.018669127452822856,
+      "r_avg": -0.024148807666456266
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": -0.03681789623880244,
+      "r_S": -0.015709850935773335,
+      "r_avg": -0.026263873587287885
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": 0.0341120958460667,
+      "r_S": -0.0993871493774781,
+      "r_avg": -0.0326375267657057
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": 0.0038981607718049194,
+      "r_S": -0.06936314508945776,
+      "r_avg": -0.03273249215882642
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": -0.07385320954479208,
+      "r_S": 0.006038877593900031,
+      "r_avg": -0.03390716597544602
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": -0.007121739621259405,
+      "r_S": -0.06684668154424346,
+      "r_avg": -0.036984210582751434
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.06491260378244565,
+      "r_S": -0.01421330255499366,
+      "r_avg": -0.039562953168719654
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.04175175043215674,
+      "r_S": -0.03756447792444422,
+      "r_avg": -0.03965811417830048
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.006541039186428226,
+      "r_S": -0.09431941082784548,
+      "r_avg": -0.050430225007136856
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.0005628606497871111,
+      "r_S": -0.11399096460264423,
+      "r_avg": -0.05727691262621567
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.08249279744328929,
+      "r_S": -0.03301587016847362,
+      "r_avg": -0.05775433380588145
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.09800923273847824,
+      "r_S": -0.02362892105143521,
+      "r_avg": -0.060819076894956726
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.02274699087022737,
+      "r_S": -0.10607822836994427,
+      "r_avg": -0.06441260962008583
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.11548724815602718,
+      "r_S": -0.021775160775235253,
+      "r_avg": -0.06863120446563122
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.06483206156687803,
+      "r_S": -0.07914545299713517,
+      "r_avg": -0.0719887572820066
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.10988760356029295,
+      "r_S": -0.041322333007380974,
+      "r_avg": -0.07560496828383696
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.06850277978845172,
+      "r_S": -0.08276604502256725,
+      "r_avg": -0.07563441240550949
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "standardized"
+      },
+      "r_P": -0.12520428288310836,
+      "r_S": -0.03287236188392681,
+      "r_avg": -0.07903832238351759
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.1438060309634239,
+      "r_S": -0.016845952588974557,
+      "r_avg": -0.08032599177619923
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.1565422279933088,
+      "r_S": -0.017036030686104753,
+      "r_avg": -0.08678912933970678
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.1068033394839672,
+      "r_S": -0.07268647675698044,
+      "r_avg": -0.08974490812047381
+    },
+    {
+      "config": {
+        "target": "log_PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "standardized"
+      },
+      "r_P": -0.006229379764324992,
+      "r_S": -0.1827648772255065,
+      "r_avg": -0.09449712849491575
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "MSE",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.19961739333466677,
+      "r_S": -0.009809718836064425,
+      "r_avg": -0.1047135560853656
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.1562249230639059,
+      "r_S": -0.07369883383667625,
+      "r_avg": -0.11496187845029107
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "MLP",
+        "loss_fn": "Huber",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.1116571509401842,
+      "r_S": -0.20405922324490397,
+      "r_avg": -0.1578581870925441
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "Fourier",
+        "loss_fn": "Physics",
+        "features": "basic",
+        "normalization": "raw"
+      },
+      "r_P": -0.2872390784584588,
+      "r_S": -0.0762244919987929,
+      "r_avg": -0.18173178522862585
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "gmpe_style",
+        "normalization": "standardized"
+      },
+      "r_P": -0.30168833348084817,
+      "r_S": -0.11100095974349182,
+      "r_avg": -0.20634464661217
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Huber",
+        "features": "gmpe_style",
+        "normalization": "raw"
+      },
+      "r_P": -0.2403243885589696,
+      "r_S": -0.2131180817022322,
+      "r_avg": -0.22672123513060088
+    },
+    {
+      "config": {
+        "target": "PGA",
+        "architecture": "ResNet",
+        "loss_fn": "Physics",
+        "features": "with_azimuth",
+        "normalization": "raw"
+      },
+      "r_P": -0.2575978144252995,
+      "r_S": -0.21186611854047158,
+      "r_avg": -0.23473196648288552
+    }
+  ]
+}

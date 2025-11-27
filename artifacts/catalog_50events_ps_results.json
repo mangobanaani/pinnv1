@@ -1,0 +1,22 @@
+{
+  "n_train_events": 40,
+  "n_test_events": 10,
+  "n_train_samples": 200000,
+  "n_test_samples": 50000,
+  "test_correlation_p": -0.004801417203552025,
+  "test_correlation_s": 0.002294598020724172,
+  "test_rmse_p": 0.5924395322799683,
+  "test_rmse_s": 0.6337453722953796,
+  "inference_time_ms": 0.48054207989480346,
+  "train_time_s": 1186.130728006363,
+  "source_diversity": {
+    "latitude_range": 15.158499999999998,
+    "longitude_range": 8.133399999999995,
+    "depth_range": 634.6,
+    "magnitude_range": 1.3999999999999995,
+    "latitude_std": 3.824829449527783,
+    "longitude_std": 2.191070240588776,
+    "depth_std": 224.30658148736825,
+    "magnitude_std": 0.3867735125367298
+  }
+}

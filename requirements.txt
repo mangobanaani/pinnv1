@@ -1,0 +1,5 @@
+torch>=2.0
+numpy>=1.23
+matplotlib>=3.7
+scipy>=1.10
+tqdm>=4.65

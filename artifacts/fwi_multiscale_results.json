@@ -1,0 +1,53 @@
+{
+  "method": "FWI (Multi-scale L-BFGS-B)",
+  "parameters": {
+    "block_size_km": 25.0,
+    "contrast": 0.2,
+    "domain_size_km": 100.0,
+    "grid_spacing_km": 2.0,
+    "n_sources": 4,
+    "n_receivers": 8,
+    "n_inv_grid": 8,
+    "freq_bands": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "max_iter_per_band": 30
+  },
+  "metrics": {
+    "correlation": 0.13271271066974843,
+    "variance_ratio_pct": 74.62216883202541,
+    "rmse_km_s": 0.4957869463523741,
+    "mae_km_s": 0.39311216621356426,
+    "pred_mean": 1.9450026438031405,
+    "pred_std": 0.3455360538045735,
+    "true_mean": 2.0006399999999998,
+    "true_std": 0.3999994879996723
+  },
+  "optimization": {
+    "freq_bands": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "iterations_per_band": [
+      4,
+      7,
+      6,
+      7
+    ],
+    "final_misfit_per_band": [
+      747.4753728904041,
+      1171.2308925940586,
+      5678.200400802242,
+      17431.269533894963
+    ],
+    "total_iterations": 24,
+    "total_function_evals": 2600,
+    "elapsed_time_s": 79.09699177742004,
+    "converged": true
+  }
+}

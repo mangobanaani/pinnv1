@@ -1,0 +1,60 @@
+{
+  "experiment": "cross_event_generalization",
+  "config": {
+    "epochs": 100,
+    "hidden_dim": 64,
+    "num_layers": 4,
+    "n_fourier": 128,
+    "device": "mps"
+  },
+  "folds": [
+    {
+      "train_events": [
+        "negros",
+        "bohol"
+      ],
+      "test_event": "mindanao",
+      "test_event_name": "Mindanao 2019 M6.6",
+      "train_loss_final": 72.65962168375651,
+      "test_correlation_p": 0.0,
+      "test_correlation_s": 0.0,
+      "test_rmse_p": 0.10213804990053177,
+      "test_rmse_s": 0.10228081047534943,
+      "test_amplitude_error_p": 1.0756845474243164,
+      "test_amplitude_error_s": 1.1101752519607544,
+      "inference_time_ms": 0.2775649999966845,
+      "train_time_s": 6.670516014099121,
+      "n_train_samples": 31680,
+      "n_test_samples": 15840
+    }
+  ],
+  "held_out_validation": null,
+  "summary": {
+    "n_folds": 1,
+    "correlation_p": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "correlation_s": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "rmse_p": {
+      "mean": 0.10213804990053177,
+      "std": 0.0
+    },
+    "rmse_s": {
+      "mean": 0.10228081047534943,
+      "std": 0.0
+    },
+    "inference_latency_ms": {
+      "mean": 0.2775649999966845,
+      "std": 0.0
+    },
+    "generalization_assessment": "POOR - Model does not generalize across events"
+  }
+}

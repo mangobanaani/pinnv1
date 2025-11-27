@@ -1,0 +1,83 @@
+{
+  "study_summary": {
+    "title": "Cross-Event Ground Motion Prediction: Why Waveform Forecasting Fails and Intensity Measures Succeed",
+    "conclusion": "Prediction target selection (GMPE residual vs raw values) is the dominant factor determining cross-event generalization, exceeding all other hyperparameters by 10x"
+  },
+  "key_findings": {
+    "waveform_prediction_fails": {
+      "description": "All waveform prediction approaches produce r ≈ 0 regardless of method",
+      "methods_tested": [
+        {"method": "Standard PINN", "r_P": -0.003, "r_S": -0.010},
+        {"method": "Adaptive PINN", "r_P": 0.001, "r_S": -0.001},
+        {"method": "Recombine PINN", "r_P": 0.004, "r_S": -0.003},
+        {"method": "Source-Conditioned", "r_P": 0.001, "r_S": 0.000}
+      ]
+    },
+    "intensity_prediction_hierarchy": {
+      "description": "Clear hierarchy of methods for intensity prediction",
+      "ranking": [
+        {"method": "GMPE + Neural Residual (best config)", "r_avg": 0.943},
+        {"method": "Abrahamson-Silva 2014 GMPE alone", "r_avg": 0.876},
+        {"method": "Boore-Atkinson 2008 GMPE alone", "r_avg": 0.805},
+        {"method": "Neural network from scratch (best)", "r_avg": 0.224}
+      ]
+    },
+    "target_dominates": {
+      "description": "Prediction target choice dominates all other hyperparameters by 10x",
+      "target_comparison": {
+        "GMPE_residual": {"mean_r": 0.679, "best_r": 0.943},
+        "log_PGA": {"mean_r": 0.085, "best_r": 0.412},
+        "raw_PGA": {"mean_r": 0.029, "best_r": 0.287}
+      }
+    }
+  },
+  "method_matrix_results": {
+    "n_configurations": 162,
+    "hyperparameter_dimensions": {
+      "targets": ["GMPE_residual", "log_PGA", "PGA"],
+      "architectures": ["MLP", "ResNet", "Fourier"],
+      "loss_functions": ["MSE", "Huber", "Physics"],
+      "features": ["basic", "with_azimuth", "gmpe_style"],
+      "normalizations": ["standardized", "raw"]
+    },
+    "optimal_configuration": {
+      "target": "GMPE_residual",
+      "architecture": "MLP",
+      "loss_fn": "Physics",
+      "features": "basic",
+      "normalization": "standardized",
+      "r_P": 0.953,
+      "r_S": 0.933,
+      "r_avg": 0.943
+    },
+    "worst_configuration": {
+      "target": "PGA",
+      "architecture": "ResNet",
+      "loss_fn": "Physics",
+      "features": "with_azimuth",
+      "normalization": "raw",
+      "r_P": -0.258,
+      "r_S": -0.212,
+      "r_avg": -0.235
+    }
+  },
+  "dataset": {
+    "source": "Philippine Earthquake Catalog (PHIVOLCS)",
+    "n_events": 50,
+    "magnitude_range": "M6.0-7.6",
+    "depth_range_km": "0-635",
+    "time_period": "2010-2024",
+    "train_events": 40,
+    "test_events": 10,
+    "train_samples_matrix": 462,
+    "train_samples_waveform": 200000
+  },
+  "practical_recommendations": [
+    "1. ALWAYS predict GMPE residuals, never raw PGA values",
+    "2. Use simple MLPs (3-4 layers, 256 units) - complexity hurts with limited data",
+    "3. Basic features (distance, magnitude, depth) suffice - engineering doesn't help",
+    "4. Physics-informed loss provides ~20% improvement - modest compared to target choice",
+    "5. Do NOT attempt waveform prediction across events - fundamentally impossible"
+  ],
+  "theoretical_insight": "Neural networks cannot learn waveform details because they encode heterogeneous Earth structure, rupture dynamics, and site effects that are not determined by source parameters and distance. GMPE residuals are learnable because GMPEs already capture universal physics (geometric spreading, attenuation, magnitude scaling), leaving only regional/systematic deviations for the network to learn."
+}

@@ -1,0 +1,29 @@
+{
+  "experiment": "source_conditioned_comparison",
+  "config": {
+    "epochs": 1000,
+    "hidden_dim": 256,
+    "num_layers": 8,
+    "n_fourier": 64
+  },
+  "standard_pinn": {
+    "test_correlation_p": -0.0968790889870737,
+    "test_correlation_s": 0.0937797350860419,
+    "test_rmse_p": 0.10215891152620316,
+    "test_rmse_s": 0.10233117640018463,
+    "inference_time_ms": 0.4535954198217951,
+    "train_time_s": 128.66021609306335
+  },
+  "source_conditioned_pinn": {
+    "test_correlation_p": -0.035015757743188235,
+    "test_correlation_s": 0.20450455371672507,
+    "test_rmse_p": 0.10215122252702713,
+    "test_rmse_s": 0.10233579576015472,
+    "inference_time_ms": 0.49422167008742696,
+    "train_time_s": 132.04241585731506
+  },
+  "improvement": {
+    "correlation_p": 0.06186333124388547,
+    "correlation_s": 0.11072481863068317
+  }
+}
